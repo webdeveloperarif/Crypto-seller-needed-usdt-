@@ -1,0 +1,377 @@
+:root {
+    --purple-dark: #27144e; /* Main background color */
+    --purple-light: #5227cc; /* Primary action color */
+    --purple-mid: #4a1f9a; /* Card/accent background */
+    --white: #ffffff;
+    --gray-text: #a8a8a8;
+    --input-bg: #3c2471;
+    --border-color: #5d359f;
+    --font-inter: 'Inter', sans-serif;
+}
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-inter);
+    background-color: var(--purple-dark);
+    color: var(--white);
+    line-height: 1.6;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+a {
+    color: var(--gray-text);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--white);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.header-logo .icon {
+    font-size: 24px;
+    margin-right: 10px;
+    color: var(--purple-light);
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.header p {
+    color: var(--gray-text);
+    font-size: 16px;
+}
+
+/* Main Content Layout */
+.main-content {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 40px;
+}
+
+/* Form Container */
+.listing-form-container {
+    flex: 2; /* Takes up more space */
+    background-color: var(--purple-mid);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.seller-info-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--purple-light);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: var(--gray-text);
+}
+
+/* Toggle Buttons (USDT/BNB) */
+.currency-toggle p {
+    margin-bottom: 10px;
+    color: var(--white);
+    font-size: 16px;
+}
+
+.toggle-buttons {
+    display: flex;
+    background-color: var(--input-bg);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.toggle-buttons button {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    background-color: transparent;
+    color: var(--white);
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.toggle-buttons button.active {
+    background-color: var(--purple-light);
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Input and Select Styles */
+input[type="text"], select {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    color: var(--white);
+    border-radius: 8px;
+    font-size: 16px;
+    appearance: none; /* Removes default OS styling for select */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+select {
+    /* Add a custom dropdown arrow if needed */
+    background-image: url('data:image/svg+xml;charset=US-8859-1,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22%23a8a8a8%22%20d%3D%22M7.247%2011.14L2.451%205.658c-.183-.205-.183-.54%200-.746.183-.206.48-.206.663%200l4.73%205.419%204.731-5.419c.182-.206.479-.206.662%200s.182.54%200%20.746L8.753%2011.14c-.195.22-.509.22-.76.01L7.247%2011.14z%22%2F%3E%3C%2Fsvg%3E');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    padding-right: 30px;
+}
+
+input::placeholder {
+    color: #7a7a7a;
+}
+
+/* Checkbox Group */
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+    /* Custom checkbox styling can be complex, using default here */
+    margin-right: 10px;
+    transform: scale(1.1);
+    accent-color: var(--purple-light);
+}
+
+/* Create Listing Button */
+.create-listing-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--purple-light);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s;
+}
+
+.create-listing-btn:hover {
+    background-color: #6a3cf0;
+}
+
+/* Summary Card */
+.summary-card {
+    flex: 1; /* Takes up less space */
+    background-color: var(--purple-dark);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    min-height: 250px;
+    border: 2px solid var(--purple-mid); /* Slight border for separation */
+}
+
+.summary-card .icon {
+    font-size: 36px;
+    color: var(--purple-light);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.summary-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.summary-card p {
+    color: var(--gray-text);
+}
+
+
+/* Feature Cards Section */
+.feature-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 60px;
+}
+
+.feature-cards .card {
+    flex: 1;
+    background-color: var(--purple-mid);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feature-cards .card .icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+    color: var(--purple-light);
+}
+
+.feature-cards .card h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.feature-cards .card p {
+    font-size: 14px;
+    color: var(--gray-text);
+}
+
+/* Footer */
+.site-footer {
+    width: 100%;
+    max-width: 1200px;
+    padding: 40px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+.footer-logo-section {
+    max-width: 300px;
+}
+
+.footer-logo-section .logo {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.footer-logo-section .logo strong {
+    color: var(--purple-light);
+}
+
+.footer-logo-section p {
+    font-size: 14px;
+    color: var(--gray-text);
+}
+
+.footer-links {
+    display: flex;
+    gap: 50px;
+}
+
+.footer-links h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    font-size: 13px;
+    color: var(--gray-text);
+}
+
+.footer-bottom .status {
+    color: #4CAF50; /* Green dot for status */
+}
+
+.footer-bottom .social-icons span {
+    margin-left: 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .listing-form-container, .summary-card {
+        max-width: 100%;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-bottom > * {
+        margin-bottom: 10px;
+    }
+}
